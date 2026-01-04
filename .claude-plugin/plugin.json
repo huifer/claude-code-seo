@@ -1,0 +1,29 @@
+{
+  "name": "claude-seo-assistant",
+  "version": "1.0.0",
+  "description": "权威性 SEO 助手工具，支持 Next.js 项目的元数据优化、结构化数据、内容审计、客座博客搜索、站外 SEO 和本地 SEO 分析",
+  "author": "Claude Code SEO Team",
+  "capabilities": [
+    "skills",
+    "commands",
+    "agents"
+  ],
+  "keywords": [
+    "seo",
+    "next.js",
+    "metadata",
+    "structured-data",
+    "content-optimization",
+    "ee-at",
+    "off-page-seo",
+    "local-seo"
+  ],
+  "supportedLanguages": [
+    "zh-CN",
+    "en-US"
+  ],
+  "routerDetection": {
+    "appRouter": "app",
+    "pagesRouter": "pages"
+  }
+}
