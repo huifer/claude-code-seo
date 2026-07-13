@@ -1,6 +1,6 @@
 ---
 description: Google Business Profile 优化建议
-argument-hint: [--analyze] [--review-template]
+argument-hint: "[--analyze] [--review-template]"
 ---
 
 优化 Google Business Profile (GBP)。分析 GBP 完整性、提供评论策略、生成帖子示例。

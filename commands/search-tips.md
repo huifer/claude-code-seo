@@ -1,6 +1,6 @@
 ---
 description: 学习 Google 高级搜索语法和 SEO 研究技巧
-argument-hint: [topic]
+argument-hint: "[topic]"
 ---
 
 提供交互式的 Google 高级搜索语法和 SEO 研究技巧教学。帮助用户掌握搜索技巧，发现客座博客机会、分析竞争对手、进行关键词研究和内容创作研究。

@@ -1,6 +1,6 @@
 ---
 description: 本地 SEO 全面审计
-argument-hint: [--deep]
+argument-hint: "[--deep]"
 ---
 
 对项目进行全面的本地 SEO 审计。自动检测本地商家信息、NAP 一致性检查、本地关键词分析、GBP 完整性检查。

@@ -1,6 +1,6 @@
 ---
 description: HARO 机会分析
-argument-hint: [--category <topic>] [--recent]
+argument-hint: "[--category <topic>] [--recent]"
 ---
 
 分析 HARO (Help a Reporter Out) 机会，提供回复策略和模板。

@@ -1,6 +1,6 @@
 ---
 description: 品牌提及监测和追踪
-argument-hint: [--brand <name>] [--template]
+argument-hint: "[--brand <name>] [--template]"
 ---
 
 监测网上提到品牌但未加链接的地方，提供联系模板。

@@ -1,6 +1,6 @@
 ---
 description: 内容策略分析和建议
-argument-hint: [--deep-analysis]
+argument-hint: "[--deep-analysis]"
 ---
 
 分析项目的内容策略，提供全面的建议。识别内容空白、建议支柱页面主题、分析集群内容机会、评估内容发布频率、提供内容日历建议、检查关键词蚕食问题。

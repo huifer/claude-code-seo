@@ -1,6 +1,6 @@
 ---
 description: 生成或优化 robots.txt 文件
-argument-hint: [domain]
+argument-hint: "[domain]"
 ---
 
 为 Next.js 项目生成 SEO 友好的 robots.txt 文件。包含基本的爬虫规则、Sitemap 引用和常见目录的禁止规则。

@@ -1,6 +1,6 @@
 ---
 description: 对整个项目进行全面 SEO 审计
-argument-hint: [directory]
+argument-hint: "[directory]"
 ---
 
 执行完整的 SEO 审计，扫描所有页面和组件，生成详细报告和 SEO 评分（0-100 分）。

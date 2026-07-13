@@ -1,6 +1,6 @@
 ---
 description: 生成本地商家结构化数据
-argument-hint: [business-type] [--validate]
+argument-hint: "[business-type] [--validate]"
 ---
 
 生成 LocalBusiness JSON-LD 结构化数据。支持 LocalBusiness 及其子类型（Restaurant, Plumber, Lawyer 等）。

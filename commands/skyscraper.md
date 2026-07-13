@@ -1,6 +1,6 @@
 ---
 description: 摩天大楼技术分析
-argument-hint: [--topic <subject>] [--template]
+argument-hint: "[--topic <subject>] [--template]"
 ---
 
 实施摩天大楼技术策略。识别行业热门内容、分析外链和社交表现、评估改进机会、生成联系模板。

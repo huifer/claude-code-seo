@@ -1,6 +1,6 @@
 ---
 description: 图片外链策略
-argument-hint: [--analyze] [--create]
+argument-hint: "[--analyze] [--create]"
 ---
 
 制定图片外链获取策略，识别可共享的图表内容。

@@ -1,6 +1,6 @@
 ---
 description: E-E-A-T 权威性审计
-argument-hint: [--detailed]
+argument-hint: "[--detailed]"
 ---
 
 对项目进行 E-E-A-T（Experience, Expertise, Authoritativeness, Trustworthiness）权威性审计。评估专业度展示、专业能力、权威性建立和信任度建设。

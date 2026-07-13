@@ -1,6 +1,6 @@
 ---
 description: 查找客座博客机会
-argument-hint: [--niche <topic>] [--template]
+argument-hint: "[--niche <topic>] [--template]"
 ---
 
 基于项目内容分析，提供客座博客机会和投稿策略。生成 Google 搜索语法、列出高质量资源网站、提供质量评估标准和投稿建议。

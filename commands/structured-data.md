@@ -1,6 +1,6 @@
 ---
 description: 生成页面的 JSON-LD 结构化数据
-argument-hint: [page-path] [schema-type]
+argument-hint: "[page-path] [schema-type]"
 ---
 
 为指定页面生成合适的 JSON-LD 结构化数据。支持多种 Schema.org 类型，自动检测页面内容，提供 Next.js App Router 和 Pages Router 的实现代码。

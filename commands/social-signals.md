@@ -1,6 +1,6 @@
 ---
 description: 社交信号分析
-argument-hint: [--platform <name>]
+argument-hint: "[--platform <name>]"
 ---
 
 分析社交媒体表现和影响力，提供优化建议。

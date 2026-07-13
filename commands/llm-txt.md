@@ -1,6 +1,6 @@
 ---
 description: 生成 llm.txt 文件（用于 LLM 爬虫）
-argument-hint: [--verbose]
+argument-hint: "[--verbose]"
 ---
 
 生成 llm.txt 文件，帮助 AI/LLM 爬虫（如 GPTBot, ClaudeBot, Perplexity）更好地理解和索引网站内容。llm.txt 类似于 robots.txt，但是专门为 LLM 爬虫设计的协议。

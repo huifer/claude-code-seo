@@ -1,6 +1,6 @@
 ---
 description: 外链跟踪和管理
-argument-hint: [--add] [--status] [--report]
+argument-hint: "[--add] [--status] [--report]"
 ---
 
 外链建设活动跟踪和管理，记录外链建设活动、跟踪联系状态、评估成功率。

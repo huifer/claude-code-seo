@@ -1,6 +1,6 @@
 ---
 description: 生成作者简介页面
-argument-hint: [author-name]
+argument-hint: "[author-name]"
 ---
 
 为博客作者生成专业的作者简介页面。包含 E-E-A-T 要素、社交媒体链接、专业背景和作品展示，并优化 Schema.org 标记。

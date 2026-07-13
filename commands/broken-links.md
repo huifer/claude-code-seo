@@ -1,6 +1,6 @@
 ---
 description: 断链建设机会分析
-argument-hint: [--niche <topic>] [--template]
+argument-hint: "[--niche <topic>] [--template]"
 ---
 
 寻找断链建设机会，提供联系模板。生成断链搜索语法、识别高质量断链、评估替换内容价值。

@@ -1,6 +1,6 @@
 ---
 description: 生成或优化页面的元数据
-argument-hint: [page-path]
+argument-hint: "[page-path]"
 ---
 
 为指定页面生成 SEO 友好的元数据，包括 Title、Meta Description、Open Graph 标签和 Twitter Cards 标签。

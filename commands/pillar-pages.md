@@ -1,6 +1,6 @@
 ---
 description: 支柱页面（Pillar Pages）分析和生成
-argument-hint: [topic] [--analyze]
+argument-hint: "[topic] [--analyze]"
 ---
 
 分析和生成支柱页面策略。识别现有的支柱页面、评估支柱页面的完整性、建议需要创建的支柱页面、生成支柱页面大纲、建议关联的集群内容。

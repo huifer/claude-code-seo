@@ -1,6 +1,6 @@
 ---
 description: 快速 SEO 检查当前页面或选中的文件
-argument-hint: [file-path]
+argument-hint: "[file-path]"
 ---
 
 对当前工作目录或指定文件进行快速 SEO 检查，重点关注元数据完整性和明显的 SEO 问题。

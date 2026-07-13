@@ -1,6 +1,6 @@
 ---
 description: 行业目录提交策略
-argument-hint: [--niche <industry>]
+argument-hint: "[--niche <industry>]"
 ---
 
 识别高质量的行业目录提交机会，评估目录价值和提交策略。

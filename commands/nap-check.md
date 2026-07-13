@@ -1,6 +1,6 @@
 ---
 description: NAP 一致性检查
-argument-hint: [--standardize]
+argument-hint: "[--standardize]"
 ---
 
 检查网站中 NAP（Name, Address, Phone）信息的一致性。扫描所有页面查找 NAP、对比格式、识别不一致之处。

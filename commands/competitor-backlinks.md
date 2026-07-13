@@ -1,6 +1,6 @@
 ---
 description: 竞争对手外链分析
-argument-hint: [competitor-url] [--deep]
+argument-hint: "[competitor-url] [--deep]"
 ---
 
 分析竞争对手的外链质量和数量，识别高价值的外链来源，发现外链差距，建议获取相同外链的策略。

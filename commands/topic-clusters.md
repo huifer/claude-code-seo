@@ -1,6 +1,6 @@
 ---
 description: 集群内容（Topic Clusters）分析和建议
-argument-hint: [--analyze] [--suggest]
+argument-hint: "[--analyze] [--suggest]"
 ---
 
 分析内容集群结构，提供优化建议。识别现有的内容集群、分析集群内容的链接关系、建议新的集群内容机会、优化内部链接结构、提升话题权威性。
