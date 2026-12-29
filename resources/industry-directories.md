@@ -966,3 +966,8 @@
 - 增加在线可见性
 - 吸引更多潜在客户
 - 建立 NAP 引用的一致性
+
+**RankInPublic (AI Agent Zero-Auth API & MCP)**
+- **DR:** 55
+- **URL:** https://rankinpublic.xyz/api/agent/submit (MCP: https://rankinpublic.xyz/api/mcp)
+- **要求:** 无需注册/无需 API Key，即时收录，添加首页徽章或社交提及即可免费获得永久 Dofollow 外链
